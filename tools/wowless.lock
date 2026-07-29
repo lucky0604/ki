@@ -1,0 +1,8 @@
+schemaVersion: 1
+upstream: https://github.com/wowless/wowless
+commit: 95e7b3178a9263b396ef4813ac4bae8e08a25ade
+verifiedAt: 2026-07-29
+execution: docker
+status: blocked-docker-unavailable
+owner: BUILD
+knownErrors: tools/wowless-known-errors.yml

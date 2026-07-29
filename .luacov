@@ -1,0 +1,19 @@
+return {
+    include = {
+        "^Bootstrap$",
+        "^Core/",
+        "^Domain/",
+        "^Adapters/",
+        "^Classes/",
+        "^Presentation/",
+        "^UI/",
+        "^Locales/",
+        "^Simulator/",
+        "^config/",
+        "^scripts/manifest_lib$",
+    },
+    exclude = {
+        "^tests/",
+        "/%.luarocks/",
+    },
+}

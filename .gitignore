@@ -1,0 +1,25 @@
+.DS_Store
+
+# Local AI agent workspaces and generated indexes
+/agent_flow/
+/.agents/
+/.claude/
+/.codex/
+/.codegraph/
+/.cursor/
+/.gemini/
+/.cc-switch/
+/.mcp.json
+/.claude.json
+/.aider*
+
+.luarocks/
+.lua_modules/
+.coverage/
+luacov.report.out
+luacov.stats.out
+dist/
+build/
+tmp/
+tools/bin/
+*.log

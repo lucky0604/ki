@@ -1,0 +1,29 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+
+      - name: Install Lua tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes lua5.4 luajit luarocks zip unzip
+          sudo luarocks install busted
+          sudo luarocks install luacheck
+          sudo luarocks install luacov
+          cargo install stylua --version 2.5.2 --locked
+          scripts/install_wowlua_ls.sh
+
+      - name: Verify
+        run: make verify LUA=lua5.4 LUAJIT=luajit

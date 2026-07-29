@@ -1,0 +1,9 @@
+## Interface: @INTERFACE@
+## Title: ki
+## Notes: Adaptive class coach and combat HUD for Midnight
+## Author: @AUTHOR@
+## Version: @VERSION@
+## SavedVariables: KiDB
+## SavedVariablesPerCharacter: KiCharDB
+
+@FILES@
